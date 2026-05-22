@@ -1,0 +1,919 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Health CRM & Patient Engagement Solution | Developed by Rabiloo</title>
+    <meta name="description" content="Centralize patient records, streamline appointment workflows, capture consultation insights with speech-to-text AI, and manage in-clinic waiting room digital signage.">
+    <!-- Google Fonts: Plus Jakarta Sans for premium tech feel -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="container header-container">
+            <div class="logo">
+                <span class="logo-r">R</span>abi<span class="logo-blue">loo</span><span class="logo-dot">.</span><span class="logo-product">CRM</span>
+            </div>
+            <nav class="nav-menu">
+                <a href="#overview" class="nav-link">Overview</a>
+                <a href="#benefits" class="nav-link">Benefits</a>
+                <a href="#usps" class="nav-link">Why CRM</a>
+                <a href="#why-rabiloo" class="nav-link">Why Us</a>
+                <a href="#insights" class="nav-link">Insights</a>
+            </nav>
+            <div class="header-actions">
+                <button class="btn btn-outline btn-discuss-trigger">Talk to Expert</button>
+                <button class="btn btn-primary btn-demo-trigger">Request a Demo</button>
+            </div>
+            <button class="mobile-toggle" aria-label="Toggle menu" id="mobile-menu-toggle">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- SECTION 1: Hero Section -->
+    <section class="hero-section" id="hero">
+        <div class="hero-bg-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge-new">
+                    <span class="badge-pulse"></span> HEALTHCARE SOFTWARE ECOSYSTEM — SOLUTION #1
+                </span>
+                <h1 class="hero-title">Digital Health CRM for <span class="gradient-text">Healthcare Chains</span></h1>
+                <p class="hero-subtitle">Centralize customer and patient information across every branch to build a more connected, consistent, and data-driven healthcare operation.</p>
+                
+                <div class="hero-cta-group">
+                    <button class="btn btn-primary btn-large btn-demo-trigger">
+                        Request a Demo <i data-lucide="arrow-right"></i>
+                    </button>
+                    <button class="btn btn-primary btn-cyan btn-large btn-discuss-trigger">Talk to Our Expert</button>
+                    <a href="#demo-interactive" class="btn btn-text btn-large">
+                         See How It Works <i data-lucide="chevrons-down"></i>
+                    </a>
+                </div>
+                
+                <div class="hero-trust-indicator">
+                    <i data-lucide="shield-check" class="text-primary"></i>
+                    <span>🔒 HIPAA-compliant data security | Designed for clinic & hospital groups</span>
+                </div>
+            </div>
+            
+            <div class="hero-visual" id="demo-interactive">
+                <div class="dashboard-mockup">
+                    <div class="mockup-header">
+                        <div class="mockup-header-left">
+                            <div class="mockup-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="mockup-title">Rabiloo Health CRM Portal</div>
+                        </div>
+                        <span class="mockup-badge">Demo Environment</span>
+                    </div>
+                    
+                    <!-- Dashboard tab bar -->
+                    <div class="dashboard-tabs">
+                        <button class="dashboard-tab active" data-db-tab="patient360">
+                            <i data-lucide="user-check"></i> Patient 360°
+                        </button>
+                        <button class="dashboard-tab" data-db-tab="scheduler">
+                            <i data-lucide="calendar"></i> Appointments
+                        </button>
+                        <button class="dashboard-tab" data-db-tab="speech">
+                            <i data-lucide="mic"></i> AI Speech-to-Text
+                        </button>
+                        <button class="dashboard-tab" data-db-tab="signage">
+                            <i data-lucide="tv"></i> Digital Signage
+                        </button>
+                    </div>
+
+                    <div class="dashboard-body">
+                        <!-- Tab 1 content: Patient 360 -->
+                        <div class="dashboard-content active" id="db-patient360">
+                            <div class="patient-360-grid">
+                                <div class="patient-meta-card">
+                                    <div class="patient-profile">
+                                        <div class="patient-avatar">
+                                            <i data-lucide="user"></i>
+                                        </div>
+                                        <div class="patient-name">
+                                            <h4>Eleanor Vance</h4>
+                                            <p>ID: #PT-8942</p>
+                                        </div>
+                                    </div>
+                                    <div class="meta-row">
+                                        <span>Status</span>
+                                        <span class="text-primary">Active Treatment</span>
+                                    </div>
+                                    <div class="meta-row">
+                                        <span>Primary Branch</span>
+                                        <span>Downtown Clinic</span>
+                                    </div>
+                                    <div class="meta-row">
+                                        <span>Service Interest</span>
+                                        <span>Skin Rejuvenation</span>
+                                    </div>
+                                    <div class="branch-access-box">
+                                        <h5>Access Control Permissions</h5>
+                                        <span class="badge-branch">HQ Admin</span>
+                                        <span class="badge-branch">Downtown Staff</span>
+                                        <span class="badge-branch">North Hub View</span>
+                                    </div>
+                                </div>
+                                <div class="patient-timeline-card">
+                                    <h4>Visit & Care History Timeline</h4>
+                                    <div class="timeline-items">
+                                        <div class="timeline-item">
+                                            <span class="timeline-dot green"></span>
+                                            <span class="timeline-time">Today, 10:30 AM</span>
+                                            <p class="timeline-title">Consultation Completed</p>
+                                            <p class="timeline-desc">Dr. Sarah Cole - Speech-to-Text records synced</p>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <span class="timeline-dot"></span>
+                                            <span class="timeline-time">May 14, 2026</span>
+                                            <p class="timeline-title">Inquiry Received</p>
+                                            <p class="timeline-desc">Requested info on Anti-aging laser sessions</p>
+                                        </div>
+                                        <div class="timeline-item">
+                                            <span class="timeline-dot orange"></span>
+                                            <span class="timeline-time">Apr 28, 2026</span>
+                                            <p class="timeline-title">Booking Cancelled</p>
+                                            <p class="timeline-desc">Rescheduled clinic visit due to travel plans</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab 2 content: Scheduler -->
+                        <div class="dashboard-content" id="db-scheduler">
+                            <div class="appointment-list">
+                                <div class="appointment-card">
+                                    <div class="appt-info">
+                                        <div class="appt-time-badge">
+                                            <span>09:30</span>
+                                            <span>AM</span>
+                                        </div>
+                                        <div class="appt-details">
+                                            <h4>Robert Chen</h4>
+                                            <p><i data-lucide="clipboard-list"></i> Dental Implant Review</p>
+                                        </div>
+                                    </div>
+                                    <div class="appt-status">
+                                        <span class="appt-status-badge confirmed">Confirmed</span>
+                                        <p class="appt-branch">Westside Hub</p>
+                                    </div>
+                                </div>
+                                <div class="appointment-card">
+                                    <div class="appt-info">
+                                        <div class="appt-time-badge">
+                                            <span>11:15</span>
+                                            <span>AM</span>
+                                        </div>
+                                        <div class="appt-details">
+                                            <h4>Emily Watson</h4>
+                                            <p><i data-lucide="clipboard-list"></i> Dermatology Session</p>
+                                        </div>
+                                    </div>
+                                    <div class="appt-status">
+                                        <span class="appt-status-badge pending">Pending SMS</span>
+                                        <p class="appt-branch">Downtown Clinic</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="pipeline-mini-steps">
+                                <div class="pipeline-step-node completed">
+                                    <div class="step-node-icon"><i data-lucide="message-square"></i></div>
+                                    <span class="step-node-label">Inquiry</span>
+                                </div>
+                                <div class="pipeline-step-line filled"></div>
+                                <div class="pipeline-step-node completed">
+                                    <div class="step-node-icon"><i data-lucide="calendar"></i></div>
+                                    <span class="step-node-label">Booked</span>
+                                </div>
+                                <div class="pipeline-step-line filled"></div>
+                                <div class="pipeline-step-node active">
+                                    <div class="step-node-icon"><i data-lucide="check-circle-2"></i></div>
+                                    <span class="step-node-label">Confirmed</span>
+                                </div>
+                                <div class="pipeline-step-line"></div>
+                                <div class="pipeline-step-node">
+                                    <div class="step-node-icon"><i data-lucide="users"></i></div>
+                                    <span class="step-node-label">Checked-In</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab 3 content: Speech-to-Text -->
+                        <div class="dashboard-content" id="db-speech">
+                            <div class="audio-capture-widget">
+                                <div class="audio-controls-panel">
+                                    <div class="audio-wave-container" id="stt-waveform">
+                                        <div class="audio-wave-bar"></div>
+                                        <div class="audio-wave-bar"></div>
+                                        <div class="audio-wave-bar"></div>
+                                        <div class="audio-wave-bar"></div>
+                                        <div class="audio-wave-bar"></div>
+                                        <div class="audio-wave-bar"></div>
+                                        <div class="audio-wave-bar"></div>
+                                        <div class="audio-wave-bar"></div>
+                                        <div class="audio-wave-bar"></div>
+                                    </div>
+                                    <button class="btn-record-sim" id="btn-stt-record">
+                                        <i data-lucide="mic"></i>
+                                    </button>
+                                    <p class="audio-status-text" id="stt-status">Click mic to record consultation</p>
+                                    <span class="audio-helper">Simulates doctor-patient voice capture</span>
+                                </div>
+                                <div class="transcript-log-card">
+                                    <div class="transcript-header">
+                                        <span>Clinical EMR Document Draft</span>
+                                        <span>SOAP Format</span>
+                                    </div>
+                                    <div class="soap-output" id="soap-notes-display">
+                                        Click the microphone button to simulate consultation voice transcription. The AI will convert speech audio into structured medical notes.
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Tab 4 content: Digital Signage -->
+                        <div class="dashboard-content" id="db-signage">
+                            <div class="signage-preview-widget">
+                                <div class="signage-controls">
+                                    <button class="btn-signage-layout active" data-signage-layout="queue">
+                                        <i data-lucide="list-ordered"></i> Queue Status
+                                    </button>
+                                    <button class="btn-signage-layout" data-signage-layout="promo">
+                                        <i data-lucide="sparkles"></i> Health Education
+                                    </button>
+                                    <button class="btn-signage-layout" data-signage-layout="feedback">
+                                        <i data-lucide="qr-code"></i> QR Code Intake
+                                    </button>
+                                </div>
+                                <div class="tv-container-mockup">
+                                    <div class="tv-header">
+                                        <div class="tv-logo">Rabi<span>Health</span></div>
+                                        <div class="tv-time" id="tv-clock">10:45 AM</div>
+                                    </div>
+                                    <div class="tv-screen-content" id="tv-screen-view">
+                                        <!-- Default Signage View: Queue status -->
+                                        <div class="queue-screen">
+                                            <div class="queue-column">
+                                                <h5>Now Serving</h5>
+                                                <div class="queue-row-item">
+                                                    <span class="queue-num">P042</span>
+                                                    <span class="queue-room">Room 3</span>
+                                                </div>
+                                                <div class="queue-row-item">
+                                                    <span class="queue-num">P043</span>
+                                                    <span class="queue-room">Room 1</span>
+                                                </div>
+                                            </div>
+                                            <div class="queue-column">
+                                                <h5>Waiting</h5>
+                                                <div class="queue-row-item">
+                                                    <span class="queue-num">P044</span>
+                                                    <span class="queue-desc">Aesthetic</span>
+                                                </div>
+                                                <div class="queue-row-item">
+                                                    <span class="queue-num">P045</span>
+                                                    <span class="queue-desc">Consulting</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: Problem / Pain Section -->
+    <section class="pain-section" id="pain">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">The Operational Challenge</span>
+                <h2 class="section-title">Customer Data Becomes Harder to Manage as Your Healthcare Chain Grows</h2>
+                <p class="section-subtitle">As healthcare organizations expand across multiple branches, customer and patient information is often scattered across systems, spreadsheets, branch records, call logs, and communication channels. Without a unified CRM, teams may struggle to access complete customer history, maintain data accuracy, and deliver consistent service across locations.</p>
+            </div>
+            
+            <div class="pain-grid">
+                <div class="pain-card">
+                    <div class="pain-icon"><i data-lucide="network"></i></div>
+                    <div class="pain-info">
+                        <h3>Fragmented customer data across branches</h3>
+                        <p>Patient records, treatment interests, and branch visits are locked within individual silos. Staff in branch B cannot access treatment histories created at branch A.</p>
+                    </div>
+                </div>
+                <div class="pain-card">
+                    <div class="pain-icon"><i data-lucide="copy-slash"></i></div>
+                    <div class="pain-info">
+                        <h3>Duplicate and Incomplete Customer Records</h3>
+                        <p>Without unified ID indexing, patients register multiple profiles across different locations. This results in billing errors, duplicate work, and clinical service friction.</p>
+                    </div>
+                </div>
+                <div class="pain-card">
+                    <div class="pain-icon"><i data-lucide="eye-off"></i></div>
+                    <div class="pain-info">
+                        <h3>Limited Visibility into Customer History</h3>
+                        <p>Clinic receptionists and coordinators are blinded by missing records. They lack view of patient communication, notes, and past booking no-shows.</p>
+                    </div>
+                </div>
+                <div class="pain-card">
+                    <div class="pain-icon"><i data-lucide="bar-chart-2"></i></div>
+                    <div class="pain-info">
+                        <h3>Difficult Customer Segmentation and Reporting</h3>
+                        <p>Compiling cross-branch performance report models requires manually merging spreadsheets, wasting administrative time and leaving management blind to drop-offs.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: Overview Section -->
+    <section class="overview-section" id="overview">
+        <div class="container">
+            <div class="overview-grid">
+                <div class="overview-visual-box">
+                    <div class="overview-circle-concept">
+                        <i data-lucide="database"></i>
+                        <span>Unified CRM<br>Database</span>
+                    </div>
+                    <div class="satellite-node node-1">
+                        <i data-lucide="building-2"></i>
+                        <span>Branch A</span>
+                    </div>
+                    <div class="satellite-node node-2">
+                        <i data-lucide="building-2"></i>
+                        <span>Branch B</span>
+                    </div>
+                    <div class="satellite-node node-3">
+                        <i data-lucide="building-2"></i>
+                        <span>Branch C</span>
+                    </div>
+                    <div class="satellite-node node-4">
+                        <i data-lucide="tablet"></i>
+                        <span>Call Center</span>
+                    </div>
+                    <div class="concept-line line-1"></div>
+                    <div class="concept-line line-2"></div>
+                </div>
+                
+                <div class="overview-info">
+                    <span class="section-tag">Product Overview</span>
+                    <h2 class="section-title">What is Digital Health CRM?</h2>
+                    <p class="section-subtitle" style="margin-left: 0;">Digital Health CRM is a centralized customer relationship management solution designed for healthcare chain models. It helps organizations manage customer and patient information, interaction history, appointment records, service interests, and branch-level activities in one connected system.</p>
+                    
+                    <ul class="overview-checklist">
+                        <li>
+                            <i data-lucide="check-circle-2"></i>
+                            <div>
+                                <strong>Customer 360° Profile</strong>
+                                <span>Get complete clinical, operational, and communication transparency of every patient on a single screen.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i data-lucide="check-circle-2"></i>
+                            <div>
+                                <strong>Multi-Branch Customer Data Management</strong>
+                                <span>Share patient records securely across clinics with configurable role-based access levels.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i data-lucide="check-circle-2"></i>
+                            <div>
+                                <strong>Interaction & Service History Tracking</strong>
+                                <span>Keep chronologically detailed records of calls, app messages, booking edits, and clinic touchpoints.</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i data-lucide="check-circle-2"></i>
+                            <div>
+                                <strong>Customer Segmentation & Insights</strong>
+                                <span>Automate patient segmentation based on treatments, branches, and service choices for targeted follow-up.</span>
+                            </div>
+                        </li>
+                    </ul>
+                    
+                    <div class="overview-actions">
+                        <button class="btn btn-primary btn-large btn-demo-trigger">Request a Demo</button>
+                        <a href="https://rabiloo.com" target="_blank" class="btn btn-outline btn-large">See User Guide</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: Key Benefits Section -->
+    <section class="benefits-section" id="benefits">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Business Impact</span>
+                <h2 class="section-title">Built to Improve Customer Understanding and Operational Control</h2>
+                <p class="section-subtitle">Empower your healthcare chain with centralized data models that optimize manager oversight while delivering smoother, personalized patient journeys.</p>
+            </div>
+            
+            <div class="tab-container">
+                <div class="tab-headers">
+                    <button class="tab-btn active" data-benefit-tab="managers">
+                        <i data-lucide="shield-check"></i> For Business Managers
+                    </button>
+                    <button class="tab-btn" data-benefit-tab="patients">
+                        <i data-lucide="users"></i> For Customers & Patients
+                    </button>
+                </div>
+                
+                <!-- Benefit Content for Managers -->
+                <div class="tab-content active" id="benefit-managers">
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <div class="benefit-icon-wrap"><i data-lucide="eye"></i></div>
+                            <h4>Better control across branches</h4>
+                            <p>Track customer data, incoming leads, appointment statuses, patient care timelines, and consulting efficiency across every branch in real-time.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon-wrap"><i data-lucide="unplug"></i></div>
+                            <h4>Reduced lead leakage</h4>
+                            <p>Ensure zero dropped patient inquiries through automated lead assignment, task reminder checklists, and proactive follow-up workflows.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon-wrap"><i data-lucide="shield-alert"></i></div>
+                            <h4>Standardized customer engagement</h4>
+                            <p>Standardize consultations, appointment reminders, post-treatment care, and communications at every branch touchpoint.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon-wrap"><i data-lucide="trending-up"></i></div>
+                            <h4>Data-driven decision making</h4>
+                            <p>Easily analyze lead sources, conversion rates, no-show trends, consultation quality, and customer care effectiveness.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Benefit Content for Patients -->
+                <div class="tab-content" id="benefit-patients">
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <div class="benefit-icon-wrap"><i data-lucide="zap"></i></div>
+                            <h4>Faster and smoother booking experience</h4>
+                            <p>Patients enjoy a seamless appointment booking, immediate confirmation, and clear pre-visit instructions across channels.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon-wrap"><i data-lucide="smile"></i></div>
+                            <h4>More personalized care</h4>
+                            <p>Medical and administrative staff access interaction histories, service needs, and care statuses instantly without repetitive questions.</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-icon-wrap"><i data-lucide="award"></i></div>
+                            <h4>Consistent experience across branches</h4>
+                            <p>Patients receive the same high standard of care and standardized service quality, regardless of which branch they visit.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: Product USP Section -->
+    <section class="usp-section" id="usps">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Our Unique Advantages</span>
+                <h2 class="section-title">Why choose our CRM & Customer Engagement Platform?</h2>
+                <p class="section-subtitle">Discover features developed specifically to address the unique complexities of growing clinic chains and medical service networks.</p>
+            </div>
+            
+            <div class="usp-grid">
+                <div class="usp-card">
+                    <div class="usp-icon-wrap"><i data-lucide="building"></i></div>
+                    <h3>Designed for Healthcare Chain Operations</h3>
+                    <p>Standardize multi-clinic structures with branch-level access control, data partitioning, and aggregated reports.</p>
+                </div>
+                <div class="usp-card">
+                    <div class="usp-icon-wrap"><i data-lucide="cpu"></i></div>
+                    <h3>Connected with the Full Healthcare Ecosystem</h3>
+                    <p>Operates in perfect harmony with clinical HIS/EMR systems, reception Kiosks, POS, Inventory, and Loyalty apps.</p>
+                </div>
+                <div class="usp-card">
+                    <div class="usp-icon-wrap"><i data-lucide="shield-check"></i></div>
+                    <h3>More Than CRM — A Patient Service Supporting System</h3>
+                    <p>Includes clinic workflow helpers such as AI Speech-to-Text transcription and waiting room digital signage layouts.</p>
+                </div>
+                <div class="usp-card">
+                    <div class="usp-icon-wrap"><i data-lucide="sliders"></i></div>
+                    <h3>Standardized Operations, Flexible Configuration</h3>
+                    <p>Enforce corporate booking compliance while configuring workflows, custom lists, and intakes to regional needs.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: Impressive Numbers Section -->
+    <section class="metrics-section" id="metrics">
+        <div class="metrics-bg-overlay"></div>
+        <div class="container">
+            <div class="metrics-grid-layout">
+                <div class="metrics-info">
+                    <span class="section-tag style-white">Proven Results</span>
+                    <h2 class="section-title text-white">Proven impact for growing healthcare businesses</h2>
+                    <p class="section-subtitle text-gray">We measure the value delivered to healthcare chains through real indicators of improved operational efficiency and patient retention.</p>
+                    <button class="btn btn-primary btn-large btn-demo-trigger">Request a Free ROI Audit</button>
+                </div>
+                <div class="metrics-numbers">
+                    <div class="metric-num-card">
+                        <div class="num" data-val="95">95%</div>
+                        <p class="label">Lead Conversion Visibility</p>
+                    </div>
+                    <div class="metric-num-card">
+                        <div class="num" data-val="40">-40%</div>
+                        <p class="label">Time Spent on Consultation Notes</p>
+                    </div>
+                    <div class="metric-num-card">
+                        <div class="num" data-val="0">0</div>
+                        <p class="label">Missed Patient Bookings</p>
+                    </div>
+                    <div class="metric-num-card">
+                        <div class="num" data-val="3.5">3.5h</div>
+                        <p class="label">Weekly Hours Saved Per Coordinator</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 7: Why Choose Company Section -->
+    <section class="rabiloo-section" id="why-rabiloo">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Our Capabilities</span>
+                <h2 class="section-title">Why Choose Rabiloo for Healthcare Digital Transformation?</h2>
+                <p class="section-subtitle">Partner with an experienced technology provider capable of building, scaling, and integrating custom healthcare software.</p>
+            </div>
+            
+            <div class="rabiloo-grid">
+                <div class="rabiloo-card">
+                    <div class="rabiloo-icon"><i data-lucide="book-open-check"></i></div>
+                    <h3>In-depth Knowledge in Healthcare Technology</h3>
+                    <p>Rabiloo develops digital solutions for healthcare organizations with a strong understanding of operational workflows, patient service journeys, and system integration requirements.</p>
+                </div>
+                <div class="rabiloo-card">
+                    <div class="rabiloo-icon"><i data-lucide="code-2"></i></div>
+                    <h3>Comprehensive Healthcare Software Development Capability</h3>
+                    <p>From CRM and mobile app to HIS/EMR, Kiosk/POS, Inventory, and Loyalty systems, Rabiloo can build connected healthcare solutions tailored to real business operations.</p>
+                </div>
+                <div class="rabiloo-card">
+                    <div class="rabiloo-icon"><i data-lucide="layers"></i></div>
+                    <h3>Scalable System Design for Chain Models</h3>
+                    <p>Our solutions are designed to support multi-branch healthcare businesses with scalable architecture, role-based access, and flexible workflow configuration.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 8: Trusted by Leading Businesses -->
+    <section class="clients-section">
+        <div class="container">
+            <h3 class="clients-title">Trusted by Leading Healthcare Chains & Clinics</h3>
+            <div class="logo-marquee-wrapper">
+                <div class="logo-marquee">
+                    <span class="logo-item"><i data-lucide="heart"></i> MedLife Hospital</span>
+                    <span class="logo-item"><i data-lucide="sparkles"></i> Aura Aesthetic Clinic</span>
+                    <span class="logo-item"><i data-lucide="activity"></i> ProCare Health Group</span>
+                    <span class="logo-item"><i data-lucide="smile"></i> DentalAlign Network</span>
+                    <span class="logo-item"><i data-lucide="shield"></i> Wellness Hub</span>
+                    <span class="logo-item"><i data-lucide="plus"></i> Core Therapy Centers</span>
+                </div>
+                <!-- Loop duplicate -->
+                <div class="logo-marquee" aria-hidden="true">
+                    <span class="logo-item"><i data-lucide="heart"></i> MedLife Hospital</span>
+                    <span class="logo-item"><i data-lucide="sparkles"></i> Aura Aesthetic Clinic</span>
+                    <span class="logo-item"><i data-lucide="activity"></i> ProCare Health Group</span>
+                    <span class="logo-item"><i data-lucide="smile"></i> DentalAlign Network</span>
+                    <span class="logo-item"><i data-lucide="shield"></i> Wellness Hub</span>
+                    <span class="logo-item"><i data-lucide="plus"></i> Core Therapy Centers</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 9: Customer Testimonials -->
+    <section class="testimonials-section" id="testimonials">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Client Success</span>
+                <h2 class="section-title">What our customers say?</h2>
+                <p class="section-subtitle">Read how healthcare chain executives optimized patient satisfaction and operations with our platform.</p>
+            </div>
+            
+            <div class="testimonial-slider-container">
+                <div class="testimonial-slider">
+                    <div class="testimonial-card active">
+                        <div class="testimonial-stars">
+                            <i data-lucide="star" class="fill-gold"></i>
+                            <i data-lucide="star" class="fill-gold"></i>
+                            <i data-lucide="star" class="fill-gold"></i>
+                            <i data-lucide="star" class="fill-gold"></i>
+                            <i data-lucide="star" class="fill-gold"></i>
+                        </div>
+                        <p class="testimonial-quote">"Before deploying Rabiloo's CRM, patient booking drop-offs across our 12 dental clinics were a blind spot. Now, coordinators share customer profiles, and the speech-to-text integration has cut administrative note time significantly!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i data-lucide="user"></i></div>
+                            <div class="author-info">
+                                <h4>Dr. David Park</h4>
+                                <h4>Operations Director at DentalAlign Network</h4>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">
+                            <i data-lucide="star" class="fill-gold"></i>
+                            <i data-lucide="star" class="fill-gold"></i>
+                            <i data-lucide="star" class="fill-gold"></i>
+                            <i data-lucide="star" class="fill-gold"></i>
+                            <i data-lucide="star" class="fill-gold"></i>
+                        </div>
+                        <p class="testimonial-quote">"Managing wait rooms and signage at 8 aesthetic locations was chaotic. The centralized signage tool changed that instantly. Displaying queue status synchronized with CRM check-ins has greatly elevated the client experience."</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar"><i data-lucide="user"></i></div>
+                            <div class="author-info">
+                                <h4>Rebecca Chen</h4>
+                                <h4>Patient Service Manager at Aura Aesthetic</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="slider-controls">
+                    <button class="control-btn prev-btn" aria-label="Previous testimonial"><i data-lucide="chevron-left"></i></button>
+                    <div class="slider-dots">
+                        <span class="dot-indicator active" data-index="0"></span>
+                        <span class="dot-indicator" data-index="1"></span>
+                    </div>
+                    <button class="control-btn next-btn" aria-label="Next testimonial"><i data-lucide="chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 10: Awards & Certifications -->
+    <section class="awards-section">
+        <div class="container">
+            <div class="awards-grid">
+                <div class="award-item">
+                    <div class="award-badge"><i data-lucide="shield-check"></i></div>
+                    <h4 class="award-name">ISO 27001 Certified</h4>
+                    <p class="award-desc">Our systems meet globally recognized standards for data security and information management.</p>
+                </div>
+                <div class="award-item">
+                    <div class="award-badge"><i data-lucide="award"></i></div>
+                    <h4 class="award-name">Sao Khue Technology Award</h4>
+                    <p class="award-desc">Recognized for delivering outstanding digital transformation solutions for enterprises.</p>
+                </div>
+                <div class="award-item">
+                    <div class="award-badge"><i data-lucide="cloud"></i></div>
+                    <h4 class="award-name">AWS Advanced Partner</h4>
+                    <p class="award-desc">Built on secure, reliable, and compliant cloud infrastructure for large clinic models.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 11: Call to Action (CTA) & Lead Capture -->
+    <section class="cta-section" id="cta">
+        <div class="cta-bg-glow"></div>
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-layout-grid">
+                    <div class="cta-info">
+                        <h2>Ready to see Digital Health CRM in action?</h2>
+                        <p>Discover how Rabiloo’s CRM can centralize patient data, streamline scheduling workflows, capture speech-to-text clinical insights, and optimize signage across your locations.</p>
+                        <div class="cta-trust-list">
+                            <span><i data-lucide="check-circle-2"></i> Dedicated demonstration environment configured in 24h</span>
+                            <span><i data-lucide="check-circle-2"></i> HIPAA-compliant and secure data management</span>
+                            <span><i data-lucide="check-circle-2"></i> Free integration consultation for EMR/HIS systems</span>
+                        </div>
+                    </div>
+                    
+                    <div class="cta-form-container">
+                        <form class="cta-form" id="lead-form">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="lead-name">Full Name *</label>
+                                    <input type="text" id="lead-name" placeholder="John Doe" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lead-company">Organization Name *</label>
+                                    <input type="text" id="lead-company" placeholder="Health Group Inc." required>
+                                </div>
+                            </div>
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="lead-email">Business Email *</label>
+                                    <input type="email" id="lead-email" placeholder="john@clinicgroup.com" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="lead-phone">Phone Number *</label>
+                                    <input type="tel" id="lead-phone" placeholder="+1 (555) 123-4567" required>
+                                </div>
+                            </div>
+                            <div class="form-group" style="margin-bottom: 16px;">
+                                <label for="lead-branches">Number of Branches *</label>
+                                <select id="lead-branches" required>
+                                    <option value="" disabled selected>Select size...</option>
+                                    <option value="1">1 branch</option>
+                                    <option value="2-5">2 to 5 branches</option>
+                                    <option value="6-20">6 to 20 branches</option>
+                                    <option value="20+">20+ branches</option>
+                                </select>
+                            </div>
+                            <div class="form-group col-span-2" style="margin-bottom: 24px;">
+                                <label for="lead-msg">Your Message / Requirements</label>
+                                <textarea id="lead-msg" placeholder="Tell us about your healthcare operations, booking system, or HIS requirements..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full btn-large">
+                                Request My Free Demo Environment
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 12: Insights / Blog Section -->
+    <section class="insights-section" id="insights">
+        <div class="container">
+            <div class="section-header text-center">
+                <span class="section-tag">Resources</span>
+                <h2 class="section-title">Insights for Healthcare Chain Growth</h2>
+                <p class="section-subtitle">Stay updated on clinical automation strategies, patient engagement practices, and system scaling insights.</p>
+            </div>
+            
+            <div class="insights-grid">
+                <article class="blog-card">
+                    <div class="blog-image-mockup teal-gradient">
+                        <i data-lucide="book-open"></i>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-tag">Healthcare CRM</span>
+                        <h3>Why Generic CRMs Fail in Multi-Branch Clinic Chains</h3>
+                        <p>Explore the security gaps, role partition issues, and patient history fragmentation that occur when deploying standard SaaS sales CRMs in medical environments.</p>
+                        <a href="https://rabiloo.com" target="_blank" class="blog-link">Read Article <i data-lucide="arrow-up-right"></i></a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image-mockup cyan-gradient">
+                        <i data-lucide="tv"></i>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-tag">Patient Engagement</span>
+                        <h3>How Connected Kiosks & Signage Boost Patient Retention</h3>
+                        <p>Discover how synchronizing reception kiosks and waiting room signage displays with EMR data reduces patient stress and speeds processing workflows.</p>
+                        <a href="https://rabiloo.com" target="_blank" class="blog-link">Read Article <i data-lucide="arrow-up-right"></i></a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-image-mockup dark-gradient">
+                        <i data-lucide="mic"></i>
+                    </div>
+                    <div class="blog-content">
+                        <span class="blog-tag">Digital Transformation</span>
+                        <h3>Speech-to-Text Technology in Modern Clinical Workflows</h3>
+                        <p>An in-depth guide on utilizing secure speech transcription models to save clinic doctors hours of data entry and automate EMR SOAP notation.</p>
+                        <a href="https://rabiloo.com" target="_blank" class="blog-link">Read Article <i data-lucide="arrow-up-right"></i></a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <div class="footer-brand col-4">
+                <div class="logo">
+                    <span class="logo-r">R</span>abi<span class="logo-blue">loo</span><span class="logo-dot">.</span><span class="logo-product">CRM</span>
+                </div>
+                <p class="footer-desc">Developed by Rabiloo - A leading technology solutions provider specializing in comprehensive software development, clinical integrations, and custom CRM systems for global markets.</p>
+                <div class="social-links">
+                    <a href="https://rabiloo.com" target="_blank" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    <a href="https://rabiloo.com" target="_blank" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                    <a href="https://rabiloo.com" target="_blank" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                    <a href="https://rabiloo.com" target="_blank" aria-label="Globe"><i data-lucide="globe"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-links-group col-8">
+                <div class="footer-links-col">
+                    <h4>Ecosystem Solution</h4>
+                    <a href="#overview">Digital Health CRM</a>
+                    <a href="https://rabiloo.com" target="_blank">Self Check-In Kiosk</a>
+                    <a href="https://rabiloo.com" target="_blank">HIS / EMR System</a>
+                    <a href="https://rabiloo.com" target="_blank">FEFO Inventory</a>
+                    <a href="https://rabiloo.com" target="_blank">Post-visit Loyalty</a>
+                </div>
+                <div class="footer-links-col">
+                    <h4>About Rabiloo</h4>
+                    <a href="https://rabiloo.com" target="_blank">Corporate Home</a>
+                    <a href="https://rabiloo.com" target="_blank">Software Development</a>
+                    <a href="https://rabiloo.com" target="_blank">Healthcare Expertise</a>
+                    <a href="https://rabiloo.com" target="_blank">Success Stories</a>
+                </div>
+                <div class="footer-links-col">
+                    <h4>Contact Us</h4>
+                    <span class="contact-info"><i data-lucide="mail"></i> contact@rabiloo.com</span>
+                    <span class="contact-info"><i data-lucide="phone"></i> (+84) 90 123 4567</span>
+                    <span class="contact-info"><i data-lucide="map-pin"></i> Hanoi, Vietnam</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p>&copy; 2026 Rabiloo. All rights reserved. Quality & Information Security standards compliant to ISO 9001 & ISO 27001.</p>
+                <div class="footer-bottom-links">
+                    <a href="https://rabiloo.com" target="_blank">Privacy Policy</a>
+                    <a href="https://rabiloo.com" target="_blank">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- INTERACTIVE MODALS -->
+    
+    <!-- Modal: Request for Demo Form -->
+    <div class="modal-overlay" id="demo-modal">
+        <div class="modal-box">
+            <button class="modal-close" aria-label="Close modal" id="modal-close-btn"><i data-lucide="x"></i></button>
+            <div class="modal-header">
+                <h3>Request a Demo Environment</h3>
+                <p>Provide your healthcare operation info. A Rabiloo clinical tech expert will connect with you within 24 hours to set up your preview workspace.</p>
+            </div>
+            <form class="modal-form" id="demo-form">
+                <div class="form-row">
+                    <div class="form-group col-6" style="margin-bottom:16px;">
+                        <label for="demo-name">Full Name *</label>
+                        <input type="text" id="demo-name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group col-6" style="margin-bottom:16px;">
+                        <label for="demo-company">Company / Clinic Group *</label>
+                        <input type="text" id="demo-company" required placeholder="Aesthetic Care Co.">
+                    </div>
+                </div>
+                <div class="form-group" style="margin-bottom:16px;">
+                    <label for="demo-work-email">Business Email *</label>
+                    <input type="email" id="demo-work-email" required placeholder="email@organization.com">
+                </div>
+                <div class="form-row">
+                    <div class="form-group col-6" style="margin-bottom:16px;">
+                        <label for="demo-phone">Phone Number *</label>
+                        <input type="tel" id="demo-phone" required placeholder="+1 (555) 123-4567">
+                    </div>
+                    <div class="form-group col-6" style="margin-bottom:16px;">
+                        <label for="demo-size">Clinic Branches</label>
+                        <select id="demo-size">
+                            <option value="1">1 clinic</option>
+                            <option value="2-5">2 to 5 clinics</option>
+                            <option value="6-20">6 to 20 clinics</option>
+                            <option value="20+">20+ clinics</option>
+                        </select>
+                    </div>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full btn-large" style="margin-top: 10px;">
+                    Generate My Demo Environment
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Success Toast Notification -->
+    <div class="toast-notification" id="success-toast">
+        <div class="toast-content">
+            <i data-lucide="check-circle" class="text-success" style="width: 24px; height: 24px;"></i>
+            <div class="toast-text">
+                <h4>Submission Successful!</h4>
+                <p>We've received your data and will contact you shortly.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script loading -->
+    <script src="app.js"></script>
+</body>
+</html>
